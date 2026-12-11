@@ -3,6 +3,7 @@
 #include <sstream>
 #include <string>
 #include "GROUP.h"
+#include "TextProcessor.h"
 #include "MyException.h"
 
 using namespace std;
@@ -526,6 +527,7 @@ void showMenu()
     cout << "7. Вывести все группы" << endl;
     cout << "8. Вывести студентов со средним баллом больше 4.0" << endl;
     cout << "9. Вывести информацию об отдельной группе" << endl;
+    cout << "10. Обработать текстовый файл" << endl;
     cout << "0. Выход" << endl;
 }
 
@@ -586,6 +588,10 @@ int main()
 
                     break;
                 }
+
+                case 10:
+                    processFile(); // Обрабатываем текстовый файл
+                    break;
 
                 case 0:
                     cout << "Завершение программы" << endl;
